@@ -65,5 +65,4 @@ How to Run
 Author
 Created as my first C programming project.
 Project Status: Completed
-
 Programming Language: C
